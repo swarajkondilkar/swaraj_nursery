@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Swaraj Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="container page"><div class="auth-wrap card">
+  <h1 style="font-size:2rem">Create your account</h1>
+  <p class="muted">Save your address, check out faster and track every order.</p>
+  <form id="registerForm" novalidate>
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"><small class="err" data-err="name"></small></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><small class="err" data-err="email"></small></div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" inputmode="numeric" maxlength="10" autocomplete="tel"><small class="err" data-err="phone"></small></div>
+    <div class="field"><label for="password">Password</label><div class="pw-row"><input id="password" name="password" type="password" autocomplete="new-password"><button type="button" id="togglePw">Show</button></div><small class="err" data-err="password"></small></div>
+    <div class="field"><label for="confirm">Confirm password</label><input id="confirm" name="confirm" type="password" autocomplete="new-password"><small class="err" data-err="confirm"></small></div>
+    <div class="field"><label class="check"><input type="checkbox" name="terms"> I agree to the terms and privacy policy</label><small class="err" data-err="terms"></small></div>
+    <button class="btn btn-block" type="submit">Create account</button>
+  </form>
+  <p style="text-align:center;margin:1rem 0 0">Already have an account? <a href="login.html">Log in</a></p>
+</div></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

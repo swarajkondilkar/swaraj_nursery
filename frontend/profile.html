@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile | Swaraj Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="container page"><h1 style="font-size:2.2rem">My profile</h1>
+<p class="muted">Signed in as <b id="welcome"></b>. You have <b id="orderCount">0</b> order(s). <a href="orders.html">View orders</a></p>
+<form id="profileForm" class="card" novalidate style="max-width:720px">
+  <h2 style="font-size:1.3rem">Your details</h2>
+  <div class="form-grid">
+    <div class="field"><label for="name">Full name</label><input id="name" name="name"><small class="err" data-err="name"></small></div>
+    <div class="field"><label for="email">Email (cannot be changed)</label><input id="email" name="email" disabled></div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" inputmode="numeric" maxlength="10"><small class="err" data-err="phone"></small></div>
+  </div>
+  <h2 style="font-size:1.3rem;margin-top:1rem">Saved address</h2>
+  <div class="form-grid">
+      <div class="field full"><label for="line1">House no. and street</label><input id="line1" name="line1" autocomplete="address-line1"><small class="err" data-err="line1"></small></div>
+      <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2"><small class="err" data-err="city"></small></div>
+      <div class="field"><label for="state">State</label><select id="state" name="state"><option value="">Choose state</option><option>Maharashtra</option><option>Madhya Pradesh</option><option>Chhattisgarh</option><option>Gujarat</option><option>Karnataka</option><option>Telangana</option><option>Delhi</option><option>Other</option></select><small class="err" data-err="state"></small></div>
+      <div class="field"><label for="pincode">Pincode</label><input id="pincode" name="pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code"><small class="err" data-err="pincode"></small></div></div>
+  <div style="display:flex;gap:.8rem;flex-wrap:wrap"><button class="btn" type="submit">Save changes</button><button class="btn btn-outline" type="button" id="logoutBtn">Log out</button></div>
+</form></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>

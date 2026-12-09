@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Swaraj Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="container page"><div class="auth-wrap card">
+  <h1 style="font-size:2rem">Welcome back</h1>
+  <p class="muted">Log in to see your cart, orders and saved address.</p>
+  <div class="alert error" id="loginAlert" hidden role="alert">Email or password is incorrect. Please try again.</div>
+  <form id="loginForm" novalidate>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><small class="err" data-err="email"></small></div>
+    <div class="field"><label for="password">Password</label><div class="pw-row"><input id="password" name="password" type="password" autocomplete="current-password"><button type="button" id="togglePw">Show</button></div><small class="err" data-err="password"></small></div>
+    <button class="btn btn-block" type="submit">Log in</button>
+  </form>
+  <p style="text-align:center;margin:1rem 0 .3rem">New here? <a href="register.html">Create an account</a></p>
+  <p class="muted" style="text-align:center;font-size:.88rem;margin:0">Demo login: demo@swaraj.in / Demo@1234</p>
+</div></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Swaraj Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="container page"><h1 style="font-size:2.2rem">Checkout</h1>
+<form id="checkoutForm" novalidate class="checkout-layout">
+  <div>
+    <div class="card" style="margin-bottom:1.2rem"><h2 style="font-size:1.4rem">Delivery address</h2>
+      <div class="form-grid"><div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"><small class="err" data-err="name"></small></div>
+      <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" inputmode="numeric" maxlength="10" autocomplete="tel"><small class="err" data-err="phone"></small></div>
+      <div class="field full"><label for="line1">House no. and street</label><input id="line1" name="line1" autocomplete="address-line1"><small class="err" data-err="line1"></small></div>
+      <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2"><small class="err" data-err="city"></small></div>
+      <div class="field"><label for="state">State</label><select id="state" name="state"><option value="">Choose state</option><option>Maharashtra</option><option>Madhya Pradesh</option><option>Chhattisgarh</option><option>Gujarat</option><option>Karnataka</option><option>Telangana</option><option>Delhi</option><option>Other</option></select><small class="err" data-err="state"></small></div>
+      <div class="field"><label for="pincode">Pincode</label><input id="pincode" name="pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code"><small class="err" data-err="pincode"></small></div></div>
+      <label class="check"><input type="checkbox" name="saveAddr" checked> Save this address to my profile</label></div>
+    <div class="card"><h2 style="font-size:1.4rem">Payment method</h2>
+      <label class="pay-option"><input type="radio" name="method" value="ONLINE" checked><span><b>Pay online</b><br><small class="muted">UPI, cards and netbanking (via Razorpay)</small></span></label>
+      <label class="pay-option"><input type="radio" name="method" value="COD"><span><b>Cash on delivery</b><br><small class="muted">Pay in cash when your plants arrive</small></span></label></div>
+  </div>
+  <aside class="summary"><h3>Your order</h3><div id="miniLines"></div>
+    <div class="sum-row"><span>Subtotal</span><span id="sSub"></span></div>
+    <div class="sum-row"><span>Delivery</span><span id="sDel"></span></div>
+    <div class="sum-row total"><span>Total</span><span id="sTotal"></span></div>
+    <p class="muted" style="font-size:.9rem">Estimated delivery by <b id="eta"></b></p>
+    <button class="btn btn-block" type="submit">Place order</button></aside>
+</form></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
